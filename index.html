@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prometheus</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,700;1,500&family=EB+Garamond:ital@1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+    <svg class="hidden-assets">
+        <defs>
+            <filter id="viscous-goo">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="8" result="blur" />
+                <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -9" result="goo" />
+                <feComposite in="SourceGraphic" in2="goo" operator="atop" />
+            </filter>
+        </defs>
+    </svg>
+    <canvas id="bloodCanvas"></canvas>
+    <div class="atmosphere"></div>
+    <div class="texture-overlay"></div>
+    <div class="main-wrapper">
+        <div class="card">
+            <div class="card-inner-frame"></div>
+            <img class="red-john-logo" src="/red_john.png" alt="Red John">
+            <h1 class="nickname">PROMETHEUS</h1>
+            <p class="real-name">Vitaly</p>
+            <p class="quote">The elegance of the mind lies in its appetite</p>
+            <div class="photo-box">
+                <img src="/prometheus.jpg" alt="Photo">
+            </div>
+            <div class="psych-stats">
+                <div class="stat-badge">MBTI: <b>INTJ</b></div>
+                <div class="stat-badge">Enneagram: <b>5w4</b></div>
+            </div>
+            <div class="meta-data">
+                XI · I · MMVI
+                <span style="opacity: 0.2">/</span>
+                <div class="flag-ru">
+                    <div class="s white"></div>
+                    <div class="s blue"></div>
+                    <div class="s red"></div>
+                </div>
+                Russia
+            </div>
+            <div class="music-player">
+                <div class="play-btn" id="playBtn"></div>
+                <div class="waveform">
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                </div>
+                <div class="track-info">
+                    <span class="track-name">Zepp Five</span>
+                </div>
+            </div>
+            <div class="socials-list">
+                <a href="https://www.instagram.com/the_prometh3us" class="social-btn">Instagram</a>
+                <a href="https://www.youtube.com/@illuzyonist_world" class="social-btn">YouTube</a>
+                <a href="https://www.snapchat.com/add/the_prometh3us" class="social-btn">Snapchat</a>
+                <a href="https://github.com/IlluzyonistCode" class="social-btn">GitHub</a>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>
