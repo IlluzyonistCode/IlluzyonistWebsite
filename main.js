@@ -11,9 +11,11 @@ document.addEventListener('mousemove', (e) => {
 
 const playBtn = document.getElementById('playBtn');
 const waveBars = document.querySelectorAll('.wave-bar');
+
 const audio = new Audio('zepp-five.mp3');
 audio.volume = 0.5;
 audio.currentTime = 39;
+
 let isPlaying = false;
 
 playBtn.addEventListener('click', () => {
@@ -46,6 +48,7 @@ function resize() {
 }
 
 window.addEventListener('resize', resize);
+
 resize();
 
 class BloodDrop {
@@ -92,10 +95,13 @@ class BloodDrop {
             this.hangTimer++;
             
             this.wobblePhase += 0.05;
+
             const wobble = Math.sin(this.wobblePhase) * 0.3;
+
             this.x += wobble;
             
             const growth = Math.min(this.hangTimer / this.hangDuration, 1);
+
             this.currentSize = this.baseSize * (1 + growth * 0.8);
             
             this.stretchY = 1 + growth * 0.6;
@@ -111,6 +117,7 @@ class BloodDrop {
             this.velocity *= this.viscosity;
             
             const speed = Math.abs(this.velocity);
+
             this.stretchY = 1 + speed * 0.15;
             this.stretchX = 1 - speed * 0.08;
             
