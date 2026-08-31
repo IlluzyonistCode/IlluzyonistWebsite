@@ -13,6 +13,19 @@ const projects = [
         link: 'https://geoquest.corruptor.pro'
     },
     {
+        id: 'illuzyonistblog',
+        category: 'websites',
+        emoji: '📝👁️',
+        name: 'Illuzyonist Blog',
+        description: {
+            en: 'Flask-powered personal blog with a Markdown admin panel, SQLite storage, and per-post like/view tracking',
+            ru: 'Персональный блог на Flask с Markdown-панелью администратора, хранилищем SQLite и отслеживанием лайков/просмотров для каждого поста',
+            tr: 'Markdown yönetici paneli, SQLite depolama ve gönderi başına beğeni/görüntülenme takibiyle Flask tabanlı kişisel blog'
+
+        },
+        github: 'https://github.com/IlluzyonistCode/IlluzyonistBlog'
+    },
+    {
         id: 'notalone',
         category: 'websites',
         emoji: '🤝🔐',
@@ -274,6 +287,19 @@ const projects = [
         github: 'https://github.com/IlluzyonistCode/Riddler'
     },
     {
+        id: 'sentry',
+        category: 'software',
+        emoji: '🎯👁️',
+        name: 'Sentry',
+        description: {
+            en: 'Webcam-tracking pan-tilt turret with an ESP32 firmware and OpenCV control app that only fires compressed-air darts on a human\'s command',
+            ru: 'Наводящаяся по камере пан-тилт турель с прошивкой ESP32 и OpenCV-приложением управления, стреляющая дротиками сжатым воздухом только по команде человека',
+            tr: 'ESP32 üretici yazılımı ve OpenCV kontrol uygulamasıyla web kamerasından hareketi izleyen pan-tilt taret, yalnızca bir insanın komutuyla sıkıştırılmış havayla dart ateşler'
+
+        },
+        github: 'https://github.com/IlluzyonistCode/Sentry'
+    },
+    {
         id: 'vitalarm',
         category: 'software',
         emoji: '⏰🔔',
@@ -496,6 +522,19 @@ const projects = [
         github: 'https://github.com/IlluzyonistCode/Trickster'
     },
     {
+        id: 'verbatim',
+        category: 'utilities',
+        emoji: '🎙️📝',
+        name: 'Verbatim',
+        description: {
+            en: 'CLI tool that converts Markdown text into natural Russian speech via Silero TTS, with automatic and manual word-stress placement',
+            ru: 'CLI-инструмент, конвертирующий Markdown-текст в естественную русскую речь через Silero TTS с автоматической и ручной расстановкой ударений',
+            tr: 'Markdown metnini Silero TTS aracılığıyla otomatik ve manuel vurgu yerleştirmeyle doğal Rusça konuşmaya dönüştüren CLI aracı'
+
+        },
+        github: 'https://github.com/IlluzyonistCode/Verbatim'
+    },
+    {
         id: 'vitbackup',
         category: 'utilities',
         emoji: '🔒💾',
@@ -665,6 +704,19 @@ const projects = [
 
         },
         github: 'https://github.com/IlluzyonistCode/Shapeshifter'
+    },
+    {
+        id: 'soulbinder',
+        category: 'services',
+        emoji: '🛠️⚙️',
+        name: 'Soulbinder',
+        description: {
+            en: 'Pure-Python infrastructure management framework unifying network analysis, security auditing, automation, and monitoring into one event-driven core',
+            ru: 'Фреймворк управления инфраструктурой на чистом Python, объединяющий сетевой анализ, аудит безопасности, автоматизацию и мониторинг в едином событийно-ориентированном ядре',
+            tr: 'Ağ analizi, güvenlik denetimi, otomasyon ve izlemeyi tek bir olay güdümlü çekirdekte birleştiren saf Python altyapı yönetim çerçevesi'
+
+        },
+        github: 'https://github.com/IlluzyonistCode/Soulbinder'
     },
     {
         id: 'tspux',

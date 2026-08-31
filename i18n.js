@@ -5,7 +5,8 @@ const i18n = {
             about: 'About',
             stack: 'Stack',
             projects: 'Projects',
-            contact: 'Contact'
+            contact: 'Contact',
+            blog: 'Blog'
         },
         hero: {
             quote: ["If you can foresee the course of another's thoughts,", 'there will be no such thing as chance.']
@@ -17,9 +18,9 @@ const i18n = {
             education_label: 'Education',
             education_value: 'Saratov State University (SSU)',
             psychology_label: 'Psychology',
-            psychology_value: 'Generalized PD · Social PD · Obsessive-compulsive PD',
+            psychology_value: 'Social PD · Obsessive-compulsive PD',
             languages_label: 'Languages',
-            languages_value: 'English — B2 · Turkish — A2',
+            languages_value: 'English — C1 · Turkish — B2 · Indonesian — beginner',
             mindset: [
                 { icon: '🧬', label: 'On people', text: 'Useful while necessary, interesting when complex, irrelevant otherwise.' },
                 { icon: '⚙️', label: 'On work', text: 'The system either works or it doesn\'t — and I don\'t sleep until it does.' },
@@ -31,15 +32,16 @@ const i18n = {
             plans: [
                 '📱 Ship first applications to Google Play',
                 '🏗️ Go deeper into software architecture and system design',
-                '📚 Master C, C++, Scala, and Elixir at an advanced level',
+                '📚 Master C++, Scala, and Elixir at an advanced level',
                 '🚀 Push as many services to production as possible',
                 '🌱 Revisit, refine, and extend existing projects',
-                '🛠️ Keep building — more, better, deeper'
+                '🛠️ Keep building — more, better, deeper',
+                '🏛️ Leave a legacy that will live on long after I\'m gone'
             ]
         },
         stack: {
             title: 'Stack',
-            groups: ['Languages', 'Runtime & Frameworks', 'Frontend', 'Data & Automation', 'Infrastructure & DevOps']
+            groups: ['Languages', 'Runtime & Frameworks', 'Frontend', 'Data & Automation', 'Infrastructure & DevOps', 'Operating Systems', 'Embedded & IoT']
         },
         projects: {
             title: 'Projects',
@@ -72,7 +74,8 @@ const i18n = {
             about: 'Обо мне',
             stack: 'Стек',
             projects: 'Проекты',
-            contact: 'Контакты'
+            contact: 'Контакты',
+            blog: 'Блог'
         },
         hero: {
             quote: ['Если тебе дано предугадывать ход мыслей', 'человека, случайностей не будет.']
@@ -84,9 +87,9 @@ const i18n = {
             education_label: 'Образование',
             education_value: 'Саратовский государственный университет (СГУ)',
             psychology_label: 'Психология',
-            psychology_value: 'Генерализованное РЛ · Социальное РЛ · Обсессивно-компульсивное РЛ',
+            psychology_value: 'Социальное РЛ · Обсессивно-компульсивное РЛ',
             languages_label: 'Языки',
-            languages_value: 'Английский — B2 · Турецкий — A2',
+            languages_value: 'Английский — C1 · Турецкий — B2 · Индонезийский — начальный',
             mindset: [
                 { icon: '🧬', label: 'О людях', text: 'Полезны пока необходимы, интересны когда сложны, незначительны в остальных случаях.' },
                 { icon: '⚙️', label: 'О работе', text: 'Система либо работает, либо нет — и я не сплю, пока она не заработает.' },
@@ -98,15 +101,16 @@ const i18n = {
             plans: [
                 '📱 Выпустить первые приложения в Google Play',
                 '🏗️ Углубиться в архитектуру ПО и системный дизайн',
-                '📚 Освоить C, C++, Scala и Elixir на продвинутом уровне',
+                '📚 Освоить C++, Scala и Elixir на продвинутом уровне',
                 '🚀 Запустить как можно больше сервисов в продакшн',
                 '🌱 Вернуться, улучшить и расширить существующие проекты',
-                '🛠️ Продолжать строить — больше, лучше, глубже'
+                '🛠️ Продолжать строить — больше, лучше, глубже',
+                '🏛️ Оставить наследие, которое переживёт меня'
             ]
         },
         stack: {
             title: 'Стек',
-            groups: ['Языки', 'Runtime и фреймворки', 'Frontend', 'Данные и автоматизация', 'Инфраструктура и DevOps']
+            groups: ['Языки', 'Runtime и фреймворки', 'Frontend', 'Данные и автоматизация', 'Инфраструктура и DevOps', 'Операционные системы', 'Embedded и IoT']
         },
         projects: {
             title: 'Проекты',
@@ -139,7 +143,8 @@ const i18n = {
             about: 'Hakkımda',
             stack: 'Teknoloji',
             projects: 'Projeler',
-            contact: 'İletişim'
+            contact: 'İletişim',
+            blog: 'Blog'
         },
         hero: {
             quote: ['Bir insanın düşüncelerinin akışını önceden görebiliyorsan,', 'artık rastlantı diye bir şey kalmaz.']
@@ -151,9 +156,9 @@ const i18n = {
             education_label: 'Eğitim',
             education_value: 'Saratov Devlet Üniversitesi (SDÜ)',
             psychology_label: 'Psikoloji',
-            psychology_value: 'Yaygın KBB · Sosyal KBB · Obsesif-kompulsif KBB',
+            psychology_value: 'Sosyal KBB · Obsesif-kompulsif KBB',
             languages_label: 'Diller',
-            languages_value: 'İngilizce — B2 · Türkçe — A2',
+            languages_value: 'İngilizce — C1 · Türkçe — B2 · Endonezyaca — başlangıç',
             mindset: [
                 { icon: '🧬', label: 'İnsanlar hakkında', text: 'Gerekli oldukları sürece faydalı, karmaşık olduklarında ilginç, diğer durumlarda önemsiz.' },
                 { icon: '⚙️', label: 'Çalışma hakkında', text: 'Sistem ya çalışır ya çalışmaz — ve o çalışana kadar uyumam.' },
@@ -165,15 +170,16 @@ const i18n = {
             plans: [
                 '📱 İlk uygulamaları Google Play\'e göndermek',
                 '🏗️ Yazılım mimarisi ve sistem tasarımını derinlemesine öğrenmek',
-                '📚 C, C++, Scala ve Elixir\'i ileri düzeyde öğrenmek',
+                '📚 C++, Scala ve Elixir\'i ileri düzeyde öğrenmek',
                 '🚀 Mümkün olduğunca çok servisi üretime taşımak',
                 '🌱 Mevcut projeleri gözden geçirmek, iyileştirmek ve genişletmek',
-                '🛠️ İnşa etmeye devam etmek — daha fazla, daha iyi, daha derin'
+                '🛠️ İnşa etmeye devam etmek — daha fazla, daha iyi, daha derin',
+                '🏛️ Benden sonra da yaşayacak bir miras bırakmak'
             ]
         },
         stack: {
             title: 'Teknoloji Yığını',
-            groups: ['Diller', 'Runtime & Çerçeveler', 'Frontend', 'Veri & Otomasyon', 'Altyapı & DevOps']
+            groups: ['Diller', 'Runtime & Çerçeveler', 'Frontend', 'Veri & Otomasyon', 'Altyapı & DevOps', 'İşletim Sistemleri', 'Embedded & IoT']
         },
         projects: {
             title: 'Projeler',

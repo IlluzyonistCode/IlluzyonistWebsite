@@ -332,6 +332,16 @@ main {
     z-index: 1;
 }
 
+.nickname-spiral {
+    font-family: 'Segoe UI Symbol', 'Noto Sans', 'Apple Symbols', sans-serif;
+    font-size: 1.75rem;
+    line-height: 1;
+    vertical-align: middle;
+    display: inline-block;
+    color: var(--blood-vibrant);
+    text-shadow: 0 0 12px rgba(212, 0, 0, 0.6);
+}
+
 .nickname:hover {
     animation: glitch 0.3s steps(1) infinite;
 }
